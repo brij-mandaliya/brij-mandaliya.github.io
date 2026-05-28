@@ -21,7 +21,7 @@ const Projects = () => {
         'Modern UI with smooth animations'
       ],
       githubLink: 'https://github.com/brij-mandaliya/tic-tac-toe',
-      liveLink: '#'
+      liveLink: 'https://tictactoe-frontend-rsf7.onrender.com'
     },
     {
       title: 'E-commerce Website',
