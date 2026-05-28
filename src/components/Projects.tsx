@@ -34,7 +34,7 @@ const Projects = () => {
         'User authentication and profiles',
         'Admin panel for inventory management'
       ],
-      githubLink: '#',
+      githubLink: 'https://github.com/brij-mandaliya/ecommerce_website',
       liveLink: '#'
     }
   ];
@@ -53,7 +53,7 @@ const Projects = () => {
 
         <div className="grid lg:grid-cols-2 gap-8">
           {projects.map((project, index) => (
-            <Card key={index} className="glass-card hover:glow-effect transition-all duration-300 overflow-hidden animate-on-scroll" style={{animationDelay: `${index * 0.2}s`}}>
+            <Card key={index} className="glass-card hover:glow-effect transition-all duration-300 overflow-hidden animate-on-scroll" style={{ animationDelay: `${index * 0.2}s` }}>
               <div className="relative">
                 <img
                   src={project.image}
@@ -95,21 +95,39 @@ const Projects = () => {
                 </div>
 
                 {/* Links */}
-                {project.githubLink !== "#" && (
+                {(project.githubLink !== "#" || project.liveLink !== "#") && (
                   <div className="flex gap-3 pt-4">
-                    <Button asChild variant="outline" size="sm" className="flex-1">
-                      <a href={project.githubLink} target="_blank" rel="noopener noreferrer">
-                        <Github className="mr-2 h-4 w-4" />
-                        Code
-                      </a>
-                    </Button>
-                    {/* <Button
-                      size="sm"
-                      className="flex-1 bg-gradient-primary hover:opacity-90"
-                    >
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Live Demo
-                    </Button> */}
+
+                    {project.githubLink !== "#" && (
+                      <Button asChild variant="outline" size="sm" className="flex-1 hover:bg-primary hover:text-black">
+                        <a
+                          href={project.githubLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <Github className="mr-2 h-4 w-4" />
+                          Code
+                        </a>
+                      </Button>
+                    )}
+
+                    {project.liveLink !== "#" && (
+                      <Button
+                        asChild
+                        size="sm"
+                        className="flex-1 hover:bg-transparent hover:text-white hover:border-2 hover:border-opacity-50"
+                      >
+                        <a
+                          href={project.liveLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          Live Demo
+                        </a>
+                      </Button>
+                    )}
+
                   </div>
                 )}
               </CardContent>
@@ -119,7 +137,7 @@ const Projects = () => {
 
         {/* Call to Action */}
         <div className="text-center mt-16">
-          <div className="glass-card rounded-xl p-8 max-w-2xl mx-auto animate-on-scroll" style={{animationDelay: '0.4s'}}>
+          <div className="glass-card rounded-xl p-8 max-w-2xl mx-auto animate-on-scroll" style={{ animationDelay: '0.4s' }}>
             <h3 className="text-xl font-semibold gradient-text mb-4">More Projects Coming Soon</h3>
             <p className="text-muted-foreground mb-6">
               I'm constantly working on new projects and improving my skills.
