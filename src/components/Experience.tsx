@@ -14,11 +14,10 @@ const Experience = () => {
       location: 'Improwised Technologies Pvt. Ltd., Rajkot',
       description: 'Developed and delivered custom software solutions for various clients, focusing on web applications and automation tools.',
       achievements: [
-        'Successfully delivered multiple client projects on time and within budget',
-        'Working job and queue processing systems using AWS services',
-        'Hands-on experience in containerizing applications using Docker',
-        'Created automated tasks using Zapier for business process optimization',
-        'Collaborated directly with clients to understand requirements and provide technical solutions'
+        'Delivered multiple production-grade applications end-to-end using Vue.js, Nuxt.js, Laravel, and Node.js, working across the full stack to manage scalable, maintainable systems and continuously enhance features.',
+        'Designed and implemented data pipelines for a Listing Management system, while architecting AWS-based job/queue processing systems with task queues and workers for high-throughput, reliable data handling.',
+        'Built and maintained web scraping solutions using Python (Scrapy) and Laravel with custom spiders and dedicated queue workers, and contributed to a Submissions Portal enabling structured review and feedback workflows.',
+        'Containerized applications using Docker & Docker Compose and automated business workflows with Zapier, ensuring consistent deployments and improved operational efficiency.'
       ],
       technologies: ['Laravel', 'Python', 'Scrapy', 'Vue.js', 'Nuxt.js', 'PHP', 'JavaScript', 'AWS', 'Zapier'],
       icon: Users
@@ -31,13 +30,12 @@ const Experience = () => {
       location: 'Improwised Technologies Pvt. Ltd., Rajkot',
       description: 'Comprehensive training program covering full-stack development, modern frameworks, and industry best practices.',
       achievements: [
-        'Contributed to BookStack open-source project on GitHub (Laravel-based)',
-        'Completed intensive full-stack development curriculum',
-        'Built multiple projects using modern technologies',
-        'Learned industry-standard development practices and methodologies',
-        'Gained expertise in both frontend and backend technologies'
+        'Built responsive full-stack web apps with modern JavaScript and PHP frameworks',
+        'Implemented RESTful APIs with authentication/authorization; optimized MySQL & PostgreSQL databases',
+        'Collaborated with cross-functional teams using Git Flow and code reviews',
+        'Contributed to the BookStack open-source project, collaborating on enhancements and bug fixes'
       ],
-      technologies: ['JavaScript', 'Java', 'HTML/CSS', 'Database Design'],
+      technologies: ['JavaScript', 'PHP', 'Laravel', 'Vue.js', 'Nuxt.js', 'MySQL', 'PostgreSQL', 'HTML/CSS', 'Database Design'],
       icon: Code
     },
     {
@@ -48,11 +46,11 @@ const Experience = () => {
       location: 'MNS Pvt. LTD., Rajkot',
       description: 'Completed a full-stack development training program with hands-on experience through a CRM project based on real industry use cases.',
       achievements: [
-        'Completed intensive full-stack development curriculum',
-        'Learned industry-standard development practices and methodologies',
-        'Gained expertise in both frontend and backend technologies'
+        'Completed a 3-month intensive internship focused on Laravel development and enterprise application workflows',
+        'Collaborated with the ERP development team on system, feature enhancements, and performance optimization',
+        'Gained hands-on experience in backend development, database management, and ERP business process optimization'
       ],
-      technologies: ['JavaScript', 'Bootstrap', 'HTML/CSS', 'Laravel'],
+      technologies: ['JavaScript', 'Ajax', 'Laravel', 'PHP', 'Bootstrap', 'HTML/CSS',  'MySQL', 'PostgreSQL'],
       icon: Code
     }
   ];
