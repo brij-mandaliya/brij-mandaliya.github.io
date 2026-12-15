@@ -160,7 +160,7 @@ const Contact = () => {
                 
                 <Button 
                   type="submit" 
-                  className="w-full bg-gradient-primary hover:opacity-90 transition-opacity"
+                  className="w-full bg-gradient-primary hover:opacity-90 hover:text-black transition-opacity text-white-200 border-white border-opacity-10 border-2"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (
