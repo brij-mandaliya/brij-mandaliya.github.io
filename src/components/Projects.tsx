@@ -4,11 +4,29 @@ import { Badge } from '@/components/ui/badge';
 import { Github, ExternalLink } from 'lucide-react';
 import ultimateTicTacToe from '@/assets/ultimate-tictactoe.png';
 import ecommerceProject from '@/assets/ecommerce-project.png';
+import serviceBooking from '@/assets/service-booking-marketplace.png';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 
 const Projects = () => {
   const animationRef = useScrollAnimation();
   const projects = [
+    {
+      title: 'Service Booking Marketplace',
+      description: 'A full-stack marketplace where customers book time-based local services and vendors get paid automatically after delivery. The platform holds funds, takes a configurable commission, and pays vendors through Stripe Connect separate charges and transfers. It has separate customer, vendor and admin experiences.',
+      image: serviceBooking,
+      imagePosition: 'object-top',
+      technologies: ['FastAPI', 'Python', 'PostgreSQL', 'SQLAlchemy', 'Celery', 'Redis', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Stripe Connect', 'Docker'],
+      features: [
+        'Double bookings prevented by a PostgreSQL exclusion constraint on time ranges',
+        'Bookings confirmed only by verified, idempotent Stripe webhooks',
+        'Append-only ledger: charges, transfers, fees and refunds sum to zero per booking',
+        'Timezone-aware slots, slot holds during checkout, policy-based refunds',
+        'JWT auth with rotating refresh tokens, rate limiting and an audit log',
+        'Celery workers for payouts, refunds and expiry; Docker Compose stack with CI'
+      ],
+      githubLink: 'https://github.com/brij-mandaliya/service-booking-marketplace',
+      liveLink: '#'
+    },
     {
       title: 'Ultimate TicTacToe 9x9',
       description: 'An advanced implementation of the classic TicTacToe game with a twist - featuring a 3x3 grid where each cell contains another TicTacToe game. Built with modern frontend technologies for an engaging user experience.',
@@ -58,7 +76,7 @@ const Projects = () => {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-48 object-cover"
+                  className={`w-full h-48 object-cover ${project.imagePosition ?? ''}`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
               </div>
